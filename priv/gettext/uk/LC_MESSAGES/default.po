@@ -3150,3 +3150,23 @@ msgstr "У підсумку кожен візит рахується один р
 #, elixir-autogen, elixir-format
 msgid "Marked by the site's own code"
 msgstr "Позначено кодом самого сайту"
+
+#: lib/phoenix_kit_web_analytics/web/components.ex:893
+#, elixir-autogen, elixir-format
+msgid "Custom range"
+msgstr "Власний період"
+
+#: lib/phoenix_kit_web_analytics/web/components.ex:90
+#, elixir-autogen, elixir-format
+msgid "First day of the range"
+msgstr "Перший день періоду"
+
+#: lib/phoenix_kit_web_analytics/web/components.ex:888
+#, elixir-autogen, elixir-format
+msgid "Last 14 days"
+msgstr "Останні 14 днів"
+
+#: lib/phoenix_kit_web_analytics/web/components.ex:103
+#, elixir-autogen, elixir-format
+msgid "Last day of the range"
+msgstr "Останній день періоду"
